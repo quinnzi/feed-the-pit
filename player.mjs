@@ -25,19 +25,38 @@ export class Player {
                     context.clearRect(0, 0, this.game.width, this.game.height)
                     this.drawM(context)
                     this.x = this.x + 40
-                    return
+                   
                 }
-                this.drawM(context)
-                this.x = this.x + 40
+                else
+                {this.drawM(context)
+                this.x = this.x + 40}
         }
             if(this.keyArray.includes('ArrowLeft')){
-              this.drawM(context)
-             this.x = this.x - 40
-        }
-                        if(this.keyArray.includes('ArrowDown')){
-              this.y = this.y + 40
-        this.drawM(context)}
-
+            if (keyArray.length > 1){
+            context.clearRect(0, 0, this.game.width, this.game.height)
+            this.drawM(context)
+            this.x = this.x - 40
+            console.log("went up")
+          
+            }
+            else
+            {this.drawM(context)
+              this.x = this.x - 40}
+            }
+             
+        
+        if(this.keyArray.includes('ArrowDown')){
+        if (keyArray.length > 1){
+            context.clearRect(0, 0, this.game.width, this.game.height)
+            this.drawM(context)
+            this.y = this.y + 40
+            console.log("went up")
+          
+            }
+            else
+            {this.drawM(context)
+              this.y = this.y + 40}
+            }
 
     if(this.keyArray.includes('ArrowUp')){
 
@@ -46,10 +65,11 @@ export class Player {
             this.drawM(context)
             this.y = this.y - 40
             console.log("went up")
-            return
+          
             }
-            this.drawM(context)
-              this.y = this.y - 40
+            else
+            {this.drawM(context)
+              this.y = this.y - 40}
             }
 
             if(this.keyArray.includes('Enter') && this.keyArray.includes('ArrowRight'))
